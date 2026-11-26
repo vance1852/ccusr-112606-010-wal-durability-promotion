@@ -1,0 +1,22 @@
+{
+  "initial": {
+    "epoch": 1,
+    "leader": "a",
+    "history": "root",
+    "position": 10
+  },
+  "nodes": {
+    "a": "rack-1",
+    "b": "rack-2",
+    "c": "rack-3",
+    "mirror": "rack-1"
+  },
+  "independent_followers": 2,
+  "rows": [
+    {
+      "key": "base",
+      "sample": "S0",
+      "quantity": 1
+    }
+  ]
+}

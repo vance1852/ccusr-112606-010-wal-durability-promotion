@@ -1,0 +1,10 @@
+{"at": 1, "kind": "append", "key": "A", "epoch": 1, "history": "root", "at_pos": 11, "mode": "formal", "payload": {"sample": "S5", "quantity": 5}}
+{"at": 2, "kind": "log_stage", "node": "a", "epoch": 1, "history": "root", "pos": 11, "stage": "durable"}
+{"at": 3, "kind": "log_stage", "node": "b", "epoch": 1, "history": "root", "pos": 11, "stage": "durable"}
+{"at": 4, "kind": "log_stage", "node": "c", "epoch": 1, "history": "root", "pos": 11, "stage": "durable"}
+{"at": 5, "kind": "node_lost", "node": "b"}
+{"at": 6, "kind": "node_lost", "node": "a"}
+{"at": 7, "kind": "fence", "node": "a", "epoch": 1, "confirm": "done"}
+{"at": 8, "kind": "promotion_request", "node": "mirror", "new_epoch": 2, "history": "third", "parent_pos": 10}
+{"at": 9, "kind": "catchup_request", "source": "c", "target": "mirror", "history": "root", "pos": 11}
+{"at": 10, "kind": "read_receipt", "key": "A", "node": "mirror", "epoch": 2}

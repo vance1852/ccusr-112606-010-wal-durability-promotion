@@ -1,0 +1,18 @@
+{"at": 1, "kind": "append", "key": "A", "epoch": 1, "history": "root", "at_pos": 11, "mode": "formal", "payload": {"sample": "S1", "quantity": 2}}
+{"at": 2, "kind": "log_stage", "node": "a", "epoch": 1, "history": "root", "pos": 11, "stage": "durable"}
+{"at": 3, "kind": "log_stage", "node": "b", "epoch": 1, "history": "root", "pos": 11, "stage": "durable"}
+{"at": 4, "kind": "log_stage", "node": "mirror", "epoch": 1, "history": "root", "pos": 11, "stage": "durable"}
+{"at": 5, "kind": "log_stage", "node": "c", "epoch": 1, "history": "root", "pos": 11, "stage": "received"}
+{"at": 6, "kind": "log_stage", "node": "c", "epoch": 1, "history": "root", "pos": 11, "stage": "durable"}
+{"at": 7, "kind": "append", "key": "B", "epoch": 1, "history": "root", "at_pos": 12, "mode": "local", "payload": {"sample": "S2", "quantity": 3}}
+{"at": 8, "kind": "log_stage", "node": "a", "epoch": 1, "history": "root", "pos": 12, "stage": "durable"}
+{"at": 9, "kind": "node_lost", "node": "a"}
+{"at": 10, "kind": "promotion_request", "node": "b", "new_epoch": 2, "history": "second", "parent_pos": 11}
+{"at": 11, "kind": "fence", "node": "a", "epoch": 1, "confirm": "done"}
+{"at": 12, "kind": "promotion_request", "node": "b", "new_epoch": 2, "history": "second", "parent_pos": 11}
+{"at": 13, "kind": "read_receipt", "key": "A", "node": "b", "epoch": 2}
+{"at": 14, "kind": "log_stage", "node": "b", "epoch": 2, "history": "second", "pos": 11, "stage": "applied"}
+{"at": 15, "kind": "append", "key": "C", "epoch": 2, "history": "second", "at_pos": 12, "mode": "local", "payload": {"sample": "S3", "quantity": 4}}
+{"at": 16, "kind": "node_return", "node": "a", "history": "root"}
+{"at": 17, "kind": "log_stage", "node": "c", "epoch": 1, "history": "root", "pos": 12, "stage": "received"}
+{"at": 18, "kind": "read_receipt", "key": "B", "node": "b", "epoch": 2}
